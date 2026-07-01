@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Texteclair Support</title>
+    <meta
+      name="description"
+      content="Support and compatibility information for the Texteclair Chrome extension."
+    />
+    <link rel="icon" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Texteclair home">
+        <img src="assets/icon-128.png" alt="" />
+        <span>Texteclair</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#demo">Demo</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </header>
+
+    <main class="document">
+      <p class="eyebrow">Support</p>
+      <h1>Get help with Texteclair</h1>
+      <p>
+        Use the public GitHub issue tracker for setup questions, compatibility reports, bug reports,
+        and feature requests.
+      </p>
+      <p>
+        <a class="button primary" href="https://github.com/keltiek/texteclair-site/issues/new/choose"
+          >Open a support issue</a
+        >
+      </p>
+
+      <h2>Before opening an issue</h2>
+      <ul>
+        <li>Confirm you are using a current Chrome Dev or Canary build.</li>
+        <li>Check that the relevant Chrome built-in AI APIs are enabled and available.</li>
+        <li>Allow Chrome's on-device model download to finish before retrying.</li>
+        <li>Include your Chrome version, operating system, and which Texteclair action failed.</li>
+      </ul>
+
+      <h2>Common causes</h2>
+      <p>
+        If a button is disabled or a model setup message appears, Chrome may expose the API while the
+        on-device model is still downloading or initializing. If AI actions are unavailable, your
+        Chrome build, device, or selected language may not currently support the required API.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <span>Texteclair</span>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+    </footer>
+  </body>
+</html>
